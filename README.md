@@ -6,7 +6,7 @@ Gra RPG dla jednego gracza na Windows. Wczesna wersja, **pre-alpha**.
 
 1. Pobierz i uruchom `RiseOfTheNameless.exe`. Nie potrzebujesz konta na GitHubie.
 2. Jeśli Windows pokaże niebieskie okno, że nie zna tego programu, kliknij **Więcej informacji**, a potem **Uruchom mimo to**.
-3. Kliknij **Zainstaluj**. Gra pobierze się sama (ok. 230 MB), a na pulpicie pojawi się skrót.
+3. Kliknij **Zainstaluj**. Gra pobierze się sama (ok. 210 MB), a na pulpicie pojawi się skrót.
 
 Przy każdym uruchomieniu ze skrótu launcher sprawdza, czy jest nowa wersja. Twoje postacie zostają po aktualizacji.
 
